@@ -1,0 +1,192 @@
+body{
+    background-color: coral;
+}
+.main{
+    background-image: url('cafe.jpg');
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 1;
+    border: 2px solid white;
+    border-radius: 30px;
+    width: 80vw;
+    box-shadow: 3px 3px 3px;
+    margin-left: 10vw;
+}
+.nav{
+    background-color: transparent;
+    display: flex;
+    margin-top: 20px;
+    margin-left: 10vw;
+}
+.nav-list{
+    display:flex;
+    list-style: none;
+    margin-top: 30px;
+    gap: 18px;
+    margin-left: 15vw;
+}
+.nav-list a{
+    text-decoration: none;
+    color: white;
+}
+.logo{
+    color: white;
+    font-weight: 700;
+}
+.btn{
+    background-color: transparent;
+    border-radius: 30px;
+    color: white;
+    margin-top: -10px;
+    border: 2px solid white;
+}
+.btn:hover{
+    background-color: chocolate;
+}
+.cafe{
+    font-size: 60px;
+    text-align: center;
+    font-weight:600 ;
+    color: white;
+}
+.hero{
+    text-align: center;
+    color: chocolate;
+    font-size: 30px;
+    margin-top: -10px;
+}
+.btn-1{
+    text-align: center;
+    height: 15vh;
+    width: 10vw;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+.btn-1:hover{
+    background-color: chocolate;
+    height: 8vh;
+    width: 12vw;
+    border: 2px solid white;
+    border-radius: 30px;
+}
+.btn-2{
+    height: 8vh;
+    width: 12vw ;
+    background-color: chocolate;
+    border-radius: 30px;
+    border: none;
+    color: white;
+}
+.btn-2:hover{
+    border: 2px solid white;
+}
+.btns{
+    margin-left: 37vw;
+}
+.sectiona{
+    background-color: burlywood;
+    height: 80vh;
+    border-radius: 30px;
+    width: 80vw;
+    margin-left: 10vw;
+    border: 2px solid white;
+    margin-top: 10px;
+    display: flex;
+    box-shadow: 3px 3px 3px;
+}
+.lorem{
+    padding: 30px 40px;
+    font-size: 30px;
+ 
+}
+.image{
+    height: 50vh;
+    width:30vw;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    padding: 100px 30px;
+}
+.cafe1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+}
+.btnn{
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: transparent;
+    padding: 3px 15px;
+    height: 5vh;
+    width: 10vw;
+    margin-left: 20vw;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+.btnn:hover{
+    background-color: chocolate;
+}
+.span{
+    color: chocolate;
+    font-size: 40px;
+}
+@media (max-width:640px) {
+    body{
+       
+    }
+    .main{
+        width: 95vw;
+        height: 100vh;
+      margin-left: 5vw;
+    }
+    .nav-list{
+        display: none;
+    }
+    .btns{
+        display: flex;
+        gap: 40px;
+    }
+    .btn-1{
+        margin-left: -15vw;
+        width: 25vw;
+        font-weight: 700;
+    }
+     .btn-2{
+       margin-top: 15px;
+        width: 25vw;
+        font-weight: 700;
+    }
+    .image{
+        width: 80vw;
+    }
+    .sectiona{
+        margin-left: 5vw;
+        width: 95vw;
+        height: fit-content;
+        display: block;
+    }
+    .btnn{
+        width: 70vw;
+        margin-bottom: 30px;
+        font-size: 15px;
+      height: 5vh;
+      margin-left: 15vw;
+    }
+ 
+}
+@media (min-width:641px) {
+    .nav-list{
+        display: none;
+    }
+    .lorem{
+        margin-top: -13vh;
+    }
+    .btnn{
+        margin-left: 5vw;
+        width: 30vw;
+    }
+}
